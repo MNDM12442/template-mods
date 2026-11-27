@@ -1,17 +1,48 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "v5.10.1",
 	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
+		"android": "2.2081"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
+	"version": "v0.1.0",
+	"id": "yourname.tploop-sync",
+	"name": "TP Loop Sync",
+	"developer": "yourname",
+	"description": "Editor music bar that follows real song time (works with tp loops), beat grid, and tick-aligned delay for tp loops.",
+	"settings": {
+		"bpm": {
+			"type": "float",
+			"name": "BPM",
+			"default": 120.0,
+			"min": 20.0,
+			"max": 400.0
+		},
+		"first-beat": {
+			"type": "float",
+			"name": "First beat (s, in the audio)",
+			"default": 0.0,
+			"min": 0.0,
+			"max": 60.0
+		},
+		"song-offset": {
+			"type": "float",
+			"name": "Song offset (s, from level settings)",
+			"default": 0.0,
+			"min": -10.0,
+			"max": 60.0
+		},
+		"tps": {
+			"type": "int",
+			"name": "Physics ticks per second",
+			"default": 240,
+			"min": 60,
+			"max": 1000
+		},
+		"loop-ticks": {
+			"type": "int",
+			"name": "tp loop delay (ticks)",
+			"default": 1,
+			"min": 1,
+			"max": 60
+		}
 	}
 }
